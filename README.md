@@ -1,4 +1,4 @@
-# Verify bitcoin address signature online
+ # Verify bitcoin address signature online
 
 Why? Because none of the existing pages on the interwebs are good. None of them could accept all the data via get parameters, 
 and none of them were easily forkable to be hosted independently.
